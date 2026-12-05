@@ -27,7 +27,7 @@
     "@mercuryworkshop/wisp-js": "^0.4.1",
     "@titaniumnetwork-dev/ultraviolet": "^3.2.10",
     "@useinterstellar/scramjet": "^1.1.0-fixed",
-    "chalk": "^5.4.1",
+    "chalk": "^6.0.1",
     "cors": "^2.8.5",
     "dotenv": "^17.2.0",
     "express": "^4.21.2",
